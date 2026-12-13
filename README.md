@@ -1,16 +1,23 @@
-## Hi there 👋
+# AveParis — Women's Fashion
 
-<!--
-**aveparis/aveparis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**[AveParis](https://aveparis.com)** is a women's fashion brand based in **Oulu, Finland**, founded in **July 2026**. AveParis offers dresses and clothing for women, with the store available in **English and French**.
 
-Here are some ideas to get you started:
+## Shop AveParis
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🏠 [AveParis — Official Website](https://aveparis.com)
+- 👗 [Dresses Collection](https://aveparis.com/collections/all-dresses)
+- 👚 [Clothing Collection](https://aveparis.com/collections/all-clothing)
+
+## About AveParis
+
+AveParis — *the fashion with a story* — creates women's fashion including dresses, clothing, shoes, bags, accessories, and beauty. Explore the latest collections at [aveparis.com](https://aveparis.com).
+
+---
+
+## AveParis — Mode féminine
+
+**[AveParis](https://aveparis.com)** est une marque de mode féminine basée à **Oulu, en Finlande**, fondée en **juillet 2026**. AveParis propose des robes et des vêtements pour femmes, avec une boutique disponible en **anglais et en français**.
+
+- 🏠 [AveParis — Site officiel](https://aveparis.com)
+- 👗 [Collection de robes](https://aveparis.com/collections/all-dresses)
+- 👚 [Collection de vêtements](https://aveparis.com/collections/all-clothing)
